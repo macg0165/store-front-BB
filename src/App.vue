@@ -111,10 +111,7 @@ export default {
 
 <style>
 body {
-  background-image: url('@/assets/best-buy-logo.png');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed; /* Keeps the background in place when scrolling */
+  background-color: #f4f6f9;
   margin: 0;
   padding: 0;
 }
@@ -133,7 +130,7 @@ footer {
   bottom: 0;
   left: 0;
   right: 0;
-  background-color: #0a5620;
+  background-color: #1d252c;
   color: #fff;
   padding: 1rem;
   margin: 0;
